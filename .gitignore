@@ -1,0 +1,39 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfstate.backup
+.terraform.tfstate.lock.info
+
+# Ignore variable files that may contain sensitive data
+*.tfvars
+*.tfvars.json
+
+# Crash logs
+crash.log
+crash.*.log
+
+# CLI configuration
+.terraformrc
+terraform.rc
+
+# Override files (local)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Keep lockfile in version control for dependency reproducibility
+# Do NOT ignore: .terraform.lock.hcl
+
+# Editor / OS files
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+.DS_Store
+
+# Environments
+.env
+.env.*
