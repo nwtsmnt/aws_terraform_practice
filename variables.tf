@@ -1,6 +1,6 @@
-variable "environemnt" {
+variable "environment" {
   type        = string
-  description = "The environment for the deployment (e.g., dev, prod)"
+  description = "The deployment environment (e.g., dev, staging, prod)"
 }
 
 variable "aws_region" {
@@ -12,3 +12,5 @@ variable "domain" {
   type        = string
   description = "The domain name for the deployment"
 }
+
+//this file is used to store information about variables used in the script

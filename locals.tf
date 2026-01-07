@@ -1,9 +1,11 @@
 locals {
   tags = {
-    owner       = "maksym.linnik@nixs.com"
-    duedate     = "31.12.2025"
-    project     = "base-skillup"
-    environment = var.environemnt
+    owner       = "smalr@roehampton.ac.uk"
+    duedate     = "21.01.2026"
+    project     = "coursework-2"
+    environment = var.environment
     managed_by  = "terraform"
   }
 }
+
+//tags used to understand what is deployed and who is responsible for it. we can add other variables here

@@ -3,6 +3,7 @@ terraform {
 
   required_providers {
     aws = {
+      source  = "hashicorp/aws"
       version = "~> 5.0"
     }
   }
@@ -11,3 +12,5 @@ terraform {
     path = "terraform.tfstate"
   }
 }
+
+//this file is used to store information about terraform version and minimal version of provider
